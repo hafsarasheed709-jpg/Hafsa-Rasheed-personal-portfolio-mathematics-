@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafsa Rasheed — Mathematics, Machine Learning & Generative AI</title>
+<meta name="claude:search" content="Portfolio and interactive machine learning platform of Hafsa Rasheed, a BS Mathematics student at BZU Multan. Visitors can train regression, KNN, naive Bayes, SVM, decision tree, random forest, logistic regression models in the browser, watch step-by-step animations of gradient descent, K-Means and PCA, and try prediction simulators. Navy, ivory, teal and gold academic look.">
+<style>
+:root{--bg:#0a1a33;--card:rgba(247,241,227,.07);--line:rgba(247,241,227,.18);--tx:#f7f1e3;--mut:#b9b3a0;--teal:#2dd4bf;--gold:#d4af5a;--bad:#f87171;color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f7f1e3;--card:rgba(10,26,51,.05);--line:rgba(10,26,51,.2);--tx:#0a1a33;--mut:#4d5a70;--teal:#0f8f82;--gold:#9a7418;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f7f1e3;--card:rgba(10,26,51,.05);--line:rgba(10,26,51,.2);--tx:#0a1a33;--mut:#4d5a70;--teal:#0f8f82;--gold:#9a7418;color-scheme:light}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+h1,h2,h3,.logo{font-family:Georgia,"Times New Roman",serif;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.logo{margin-right:auto;font-size:20px}.logo i{color:var(--gold);font-style:normal}
+nav a,nav button,.btn{color:var(--tx);text-decoration:none;border:1px solid var(--line);background:var(--card);padding:6px 13px;border-radius:999px;font-size:14px;cursor:pointer;font-family:inherit}
+nav a.on{border-color:var(--gold);color:var(--gold)}
+.btn{background:var(--teal);color:#06231f;border:0;font-weight:600;padding:9px 18px;margin:4px 6px 4px 0;display:inline-block}
+.btn.o{background:none;color:var(--tx);border:1px solid var(--gold)}
+main{max-width:1000px;margin:0 auto;padding:22px 16px 60px}.pg{display:none}.pg.on{display:block}
+h1{font-size:clamp(30px,6vw,50px);line-height:1.1;margin:.2em 0}h1 em{color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.grid .card{margin:0}
+.mut{color:var(--mut)}.tag{color:var(--teal);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+canvas{width:100%;height:320px;display:block;border-radius:12px;border:1px solid var(--line);background:rgba(0,0,0,.12)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}.ctl label{font-size:14px;color:var(--mut)}
+select,input[type=number]{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit}
+input[type=number]{width:90px}input[type=range]{accent-color:var(--teal)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.stat{flex:1 1 105px;border:1px solid var(--line);border-radius:12px;padding:6px 12px;background:var(--card)}
+.stat small{display:block;color:var(--mut)}.stat b{font-size:17px}
+.math{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;overflow-x:auto}
+.tabs button{border:1px solid var(--line);background:var(--card);color:var(--tx);padding:5px 12px;border-radius:999px;cursor:pointer;font:inherit}
+.tabs button.on{border-color:var(--teal);color:var(--teal)}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px;vertical-align:top;text-align:left}th{color:var(--gold)}.lk a{color:var(--teal);margin-right:12px}
+footer{text-align:center;color:var(--mut);padding:24px;font-size:13px}
+</style>
+</head>
+<body>
+<nav>
+<span class="logo">Hafsa<i>.</i>Rasheed</span>
+<a href="#home">Home</a><a href="#lab">ML Lab</a><a href="#anim">Animations</a><a href="#sim">Simulators</a><a href="#projects">Projects</a><a href="#reports">Reports</a>
+<button id="th" aria-label="Toggle theme">◐</button>
+</nav>
+<main>
+
+<section class="pg" id="home">
+<p class="tag">BS Mathematics · BZU Multan</p>
+<h1>Mathematics, <em>Machine Learning</em> &amp; Generative AI</h1>
+<p class="mut" style="max-width:700px">Hafsa Rasheed — I use mathematical thinking to understand data and solve practical problems. This platform is my interactive Machine Learning laboratory: every result is calculated live in your browser.</p>
+<a class="btn" href="#lab">Open ML Lab</a><a class="btn o" href="#anim">Watch Algorithms</a><a class="btn o" href="https://hafsarasheed709-jpg.github.io/hafsa-rasheed-portfolio/" target="_blank" rel="noopener">Full portfolio</a>
+<div class="grid" style="margin-top:18px">
+<div class="card"><p class="tag">About</p><h3>BS Mathematics</h3><p class="mut">Bahauddin Zakariya University, Multan. 20+ courses with a focus on Machine Learning, AI and data analysis.</p></div>
+<div class="card"><p class="tag">Experience</p><h3>Intern — Bank Alfalah</h3><p class="mut">15 July 2026 – 1 September 2026. Exposure to banking processes and professional practice.</p></div>
+<div class="card"><p class="tag">Case study</p><h3>FMCG Excess Inventory Risk</h3><p class="mut">Decision-tree prediction of 7-day excess inventory risk. The data is synthetic, a demonstration rather than a production system. Try the tree in the <a href="#lab" style="color:var(--teal)">ML Lab</a>.</p></div>
+</div>
+<div class="card"><p class="tag">Contact</p><p>Multan, Punjab, Pakistan · <a style="color:var(--teal)" href="mailto:hafsarasheed709@gmail.com">hafsarasheed709@gmail.com</a> · <a style="color:var(--teal)" href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">LinkedIn</a> · <a style="color:var(--teal)" href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">GitHub</a></p></div>
+</section>
+
+<section class="pg" id="lab">
+<h2>Interactive ML Laboratory</h2>
+<div class="card"><h3>1 · Linear Regression</h3>
+<div class="math">ŷ = w₀ + w₁x, w₁ = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)², w₀ = ȳ − w₁x̄</div>
+<p class="mut">Click the canvas to add points; the line refits instantly.</p>
+<canvas id="c0"></canvas><div class="stats" id="s0"></div>
+<div class="ctl"><button class="btn o" id="r0">Reset points</button><label>Predict at x = <input type="number" id="px" value="2" step=".5"></label><b id="po"></b></div></div>
+
+<div class="card"><h3>2 · Classifiers &amp; validation</h3>
+<div class="mut" id="desc"></div>
+<div class="ctl"><label>Model <select id="m"><option value="log">Logistic Regression</option><option value="knn" selected>K-Nearest Neighbors</option><option value="nb">Naive Bayes</option><option value="svm">Support Vector Machine (linear)</option><option value="dt">Decision Tree</option><option value="rf">Random Forest</option></select></label>
+<label id="pl"><span id="pn"></span>: <b id="pv"></b> <input id="p" type="range"></label></div>
+<div class="ctl"><label>Click adds class:</label><span class="tabs"><button id="k0" class="on">Gold (0)</button> <button id="k1">Teal (1)</button></span><button class="btn o" id="rg">New data</button></div>
+<canvas id="c1"></canvas><div class="stats" id="s1"></div><p class="mut" id="g1"></p>
+<p class="mut">Ringed dots are the held-out test set (25%); the model never trains on them. Shaded regions show what it predicts everywhere.</p></div>
+<p class="mut">Not built yet: Manifold Learning. K-Means, PCA and Gradient Descent are in <a href="#anim" style="color:var(--teal)">Animations</a>.</p>
+</section>
+
+<section class="pg" id="anim">
+<h2>Animation Laboratory</h2>
+<div class="card">
+<div class="ctl"><label>Algorithm <select id="as">
+<option value="reg">Linear Regression fitting</option><option value="gd">Gradient Descent</option><option value="km">K-Means clustering</option><option value="pca">PCA</option><option value="dt">Decision Tree splitting (depth 0→8)</option><option value="rf">Random Forest voting (1→20 trees)</option><option value="svm">SVM boundary (training epochs)</option><option value="knn">KNN (k = 1→25)</option></select></label>
+<label id="ap"><span id="apn"></span>: <b id="apv"></b> <input id="apr" type="range"></label></div>
+<canvas id="ca"></canvas>
+<div class="ctl"><button class="btn" id="bp">▶ Play</button><button class="btn o" id="bs">⏸ Pause</button><button class="btn o" id="br">⏮ Restart</button><button class="btn o" id="bb">◀ Step back</button><button class="btn o" id="bf">Step ▶</button>
+<label>Speed <input id="sp" type="range" min="1" max="6" value="3"></label><b id="fr"></b></div>
+<p class="mut" id="at"></p></div>
+<p class="mut">Regression, gradient descent, K-Means and PCA replay the real iterations. Tree, forest, SVM and KNN sweep the model's key parameter and retrain at every frame.</p>
+</section>
+
+<section class="pg" id="sim">
+<h2>Simulation Laboratory</h2>
+<div class="grid">
+<div class="card"><h3>Regression predictor</h3><p class="mut">Synthetic data: study hours → exam score, line fitted by least squares.</p>
+<div class="ctl"><label>Hours <input type="number" id="h" value="6" step=".5" min="0" max="12"></label></div><div class="stats" id="s2"></div></div>
+<div class="card"><h3>Classification simulator</h3><p class="mut">Train a model on the lab dataset, then classify a new point.</p>
+<div class="ctl"><select id="cm"><option value="dt">Decision Tree</option><option value="knn">KNN (k=5)</option><option value="log">Logistic Regression</option><option value="rf">Random Forest</option></select>
+<label>f₁ <input type="number" id="f1" value="1" step=".5"></label><label>f₂ <input type="number" id="f2" value=".5" step=".5"></label></div><div class="stats" id="s3"></div></div>
+<div class="card"><h3>Clustering simulator</h3><p class="mut">K-Means (k=3) is trained, then your point is assigned to its nearest centroid.</p>
+<div class="ctl"><label>x <input type="number" id="cx" value="0" step=".5"></label><label>y <input type="number" id="cy" value="0" step=".5"></label></div><div class="stats" id="s4"></div></div>
+</div>
+</section>
+
+<section class="pg" id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><p class="tag">Generative AI · group project</p><h3>DukaanSaathi AI</h3><p class="mut">AI-powered business automation and growth platform for small businesses. Built with Python, Streamlit, Pandas, Plotly, Google Gemini and SQLite.</p>
+<p class="lk"><a href="https://dukaansaathi-ai-gmq9zkqdukzftmnhbccd8h.streamlit.app/" target="_blank" rel="noopener">Live app</a><a href="https://github.com/hafsarasheed709-jpg/DukaanSaathi-AI" target="_blank" rel="noopener">GitHub</a><a href="https://docs.google.com/videos/d/1Ot5yBffn4D1IlS3WTg02h_Am-AvmhBBOhFPk7i2Xw-0/play?usp=sharing" target="_blank" rel="noopener">Demo video</a></p></div>
+<div class="card"><p class="tag">Machine Learning</p><h3>FMCG Excess Inventory Risk</h3><p class="mut">Decision-tree prediction of 7-day excess inventory risk on a synthetic dataset (a demonstration, not a production system).</p>
+<p class="lk"><a href="#lab">Try the tree</a><a href="https://github.com/hafsarasheed709-jpg/fmcg-excess-inventory-risk-prediction-" target="_blank" rel="noopener">GitHub</a></p></div>
+<div class="card"><p class="tag">Career guidance</p><h3>Career Compass AI</h3><p class="mut">Streamlit career-guidance web application.</p>
+<p class="lk"><a href="https://career-compass-flat-2fuom6m5zwzzchmgntgd2w.streamlit.app/" target="_blank" rel="noopener">Live app</a></p></div>
+<div class="card"><p class="tag">Generative AI</p><h3>Nova AI</h3><p class="mut">Chatbot / assistant prototype built in Google AI Studio.</p>
+<p class="lk"><a href="https://nova-ai-1336.ai.studio" target="_blank" rel="noopener">Open</a></p></div>
+</div>
+</section>
+
+<section class="pg" id="reports">
+<h2>Semester VII Progress Report</h2>
+<p class="mut">Bahauddin Zakariya University, Multan · BS Mathematics · Hafsa Rasheed (BSE-23-25) · Three-month report, September–November 2026 · dated 25 November 2026</p>
+<div class="card"><table>
+<tr><th>Subject</th><th>Key activities</th><th>Status</th></tr>
+<tr><td>A. Fundamentals of Machine Learning</td><td>Core ML concepts, supervised learning, classification, prediction, model training and evaluation. FMCG Excess Inventory Risk Prediction with a decision-tree model. Accuracy, precision, recall and F1-score. ML learning resources and an interactive learning/portfolio website.</td><td>FMCG project: in progress. Learning website and portfolio: developed</td></tr>
+<tr><td>B. Generative AI</td><td>LLMs, prompt engineering, AI assistants, chatbot workflows, APIs and agent concepts. Google AI Studio, Gemini, Colab, Gradio and web tools. Nova AI and other prototypes; deployment through Vercel/Gradio.</td><td>Ongoing</td></tr>
+<tr><td>C. Optimization Theory</td><td>Objective functions, constraints, graphical and simplex methods including Big-M and Two-Phase; optimal, infeasible, unbounded and alternative cases; transportation models. Applied transportation project planning initiated.</td><td>Coursework ongoing; project initiated</td></tr>
+<tr><td>D. Cryptography</td><td>RSA, modular arithmetic, primes, multiplicative order, modular exponentiation. Group project on digital signatures.</td><td>Ongoing; group project in progress</td></tr>
+<tr><td>E. Game Theory</td><td>Normal and extensive form games, payoff matrices, game trees, pure and mixed strategies, dominant strategies, Nash equilibrium and SPNE.</td><td>Ongoing</td></tr>
+<tr><td>F. Translation of the Holy Qur’an VII</td><td>Study and translation including Surah Yusuf; word-by-word meanings and root-word understanding.</td><td>Ongoing</td></tr>
+</table></div>
+<div class="card"><p class="tag">Professional portfolio &amp; project links</p><p class="lk">
+<a href="https://hafsarasheed709-jpg.github.io/hafsa-rasheed-portfolio/" target="_blank" rel="noopener">Portfolio website</a><a href="https://github.com/hafsarasheed709-jpg" target="_blank" rel="noopener">GitHub</a><a href="https://career-compass-flat-2fuom6m5zwzzchmgntgd2w.streamlit.app/" target="_blank" rel="noopener">Career Compass</a><a href="https://nova-ai-1336.ai.studio" target="_blank" rel="noopener">Nova AI</a><a href="https://dukaansaathi-ai-gmq9zkqdukzftmnhbccd8h.streamlit.app/" target="_blank" rel="noopener">DukaanSaathi AI</a><a href="https://www.linkedin.com/in/hafsa-rashid-a07909430" target="_blank" rel="noopener">LinkedIn</a></p></div>
+</section>
+</main>
+<footer>© 2026 Hafsa Rasheed · BS Mathematics, BZU Multan · Educational demonstrations on synthetic data</footer>
+
+<script>
+const $=s=>document.querySelector(s),col=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const gs=r=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(6.2832*r()),mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
+function cv(id){const c=$('#'+id),d=devicePixelRatio||1;c.width=c.clientWidth*d;c.height=c.clientHeight*d;const g=c.getContext('2d');g.scale(d,d);return[g,c.clientWidth,c.clientHeight]}
+const WX=[-6,6],WY=[-4,4];
+const mp=(W,H)=>[v=>(v-WX[0])/12*W,v=>H-(v-WY[0])/8*H];
+const unmp=(c,u,v)=>{const r=c.getBoundingClientRect();return[WX[0]+(u-r.left)/r.width*12,WY[0]+(r.bottom-v)/r.height*8]};
+const stats=(id,o)=>{$(id).innerHTML=Object.entries(o).map(([k,v])=>`<div class="stat"><small>${k}</small><b>${v}</b></div>`).join('')};
+function axes(g,W,H){g.strokeStyle=col('--line');g.lineWidth=1;const[mx,my]=mp(W,H);g.beginPath();g.moveTo(mx(0),0);g.lineTo(mx(0),H);g.moveTo(0,my(0));g.lineTo(W,my(0));g.stroke()}
+function gen(seed,n=40){const r=rng(seed),p=[];for(let i=0;i<n;i++){p.push([-1.6+gs(r)*1.5,-.8+gs(r)*1.3,0]);p.push([1.6+gs(r)*1.5,.8+gs(r)*1.3,1])}return p}
+const split=P=>{const te=new Set(P.filter((_,i)=>i%4==3));return[P.filter(p=>!te.has(p)),te]};
+/* ---- models ---- */
+function tree(P,d,r,rf){const n=P.length,n1=P.filter(p=>p[2]).length,maj=n1*2>=n?1:0;
+ if(!d||n<2||!n1||n1==n)return{l:maj};let best=null,bg=1e9;
+ for(const f of rf?[r()<.5?0:1]:[0,1]){const v=[...new Set(P.map(p=>p[f]))].sort((a,b)=>a-b);
+  for(let i=0;i<v.length-1;i++){const t=(v[i]+v[i+1])/2;let a=0,an=0,b=0,bn=0;P.forEach(p=>p[f]<=t?(an++,a+=p[2]):(bn++,b+=p[2]));
+   const g=an*(1-(a/an)**2-(1-a/an)**2)+bn*(1-(b/bn)**2-(1-b/bn)**2);if(g<bg){bg=g;best=[f,t]}}}
+ if(!best)return{l:maj};const[f,t]=best;return{f,t,a:tree(P.filter(p=>p[f]<=t),d-1,r,rf),b:tree(P.filter(p=>p[f]>t),d-1,r,rf)}}
+const tp=(t,x,y)=>t.l!==undefined?t.l:((t.f?y:x)<=t.t?tp(t.a,x,y):tp(t.b,x,y));
+function fit(m,p,tr,ep=400){
+ if(m=='knn')return(x,y)=>{const d=tr.map(q=>[(q[0]-x)**2+(q[1]-y)**2,q[2]]).sort((a,b)=>a[0]-b[0]).slice(0,p);return d.reduce((s,q)=>s+q[1],0)*2>=d.length?1:0};
+ if(m=='log'){let w=[0,0,0];for(let e=0;e<p;e++){const g=[0,0,0];tr.forEach(q=>{const z=1/(1+Math.exp(-(w[0]*q[0]+w[1]*q[1]+w[2])))-q[2];g[0]+=z*q[0];g[1]+=z*q[1];g[2]+=z});w=w.map((v,i)=>v-.1*g[i]/tr.length)}return(x,y)=>w[0]*x+w[1]*y+w[2]>=0?1:0}
+ if(m=='svm'){let w=[0,0],b=0;const lam=1/(p*tr.length);for(let e=0;e<ep;e++){const g=[lam*w[0],lam*w[1]];let gb=0;tr.forEach(q=>{const t=q[2]?1:-1;if(t*(w[0]*q[0]+w[1]*q[1]+b)<1){g[0]-=t*q[0]/tr.length;g[1]-=t*q[1]/tr.length;gb-=t/tr.length}});w=[w[0]-.3*g[0],w[1]-.3*g[1]];b-=.3*gb}return(x,y)=>w[0]*x+w[1]*y+b>=0?1:0}
+ if(m=='nb'){const S=[0,1].map(c=>{const a=tr.filter(q=>q[2]==c),mu=[0,1].map(f=>mean(a.map(q=>q[f])));return{mu,v:[0,1].map(f=>mean(a.map(q=>(q[f]-mu[f])**2))+1e-6),pr:Math.log(a.length/tr.length)}});
+  return(x,y)=>{const l=S.map(s=>s.pr+[x,y].reduce((t,u,f)=>t-.5*Math.log(s.v[f])-(u-s.mu[f])**2/(2*s.v[f]),0));return l[1]>=l[0]?1:0}}
+ if(m=='dt'){const T=tree(tr,p,rng(1),0);return(x,y)=>tp(T,x,y)}
+ const Ts=[];for(let i=0;i<p;i++){const r=rng(i+11);Ts.push(tree(tr.map(()=>tr[Math.floor(r()*tr.length)]),5,r,1))}
+ return(x,y)=>Ts.reduce((s,T)=>s+tp(T,x,y),0)*2>=Ts.length?1:0}
+const acc=(f,P)=>P.length?P.filter(p=>f(p[0],p[1])==p[2]).length/P.length:0;
+function regions(g,W,H,pred,P,te){const[mx,my]=mp(W,H),cw=W/60,ch=H/40;
+ for(let i=0;i<60;i++)for(let j=0;j<40;j++){g.fillStyle=pred(-6+(i+.5)/5,4-(j+.5)/5)?'rgba(45,212,191,.3)':'rgba(212,175,90,.3)';g.fillRect(i*cw,j*ch,cw+1,ch+1)}
+ P.forEach(p=>{g.beginPath();g.arc(mx(p[0]),my(p[1]),4.2,0,7);g.fillStyle=p[2]?col('--teal'):col('--gold');g.fill();if(te&&te.has(p)){g.strokeStyle=col('--tx');g.lineWidth=2;g.stroke()}})}
+/* ---- lab 1: regression ---- */
+const R0=()=>{const r=rng(3),a=[];for(let i=0;i<12;i++){const x=r()*8-4;a.push([x,1+.5*x+gs(r)*.5])}return a};let RP=R0();
+const ols=P=>{const mx=mean(P.map(p=>p[0])),my=mean(P.map(p=>p[1]));let a=0,b=0;P.forEach(p=>{a+=(p[0]-mx)*(p[1]-my);b+=(p[0]-mx)**2});const w1=b?a/b:0;return[my-w1*mx,w1]};
+function lab0(){const[g,W,H]=cv('c0'),[mx,my]=mp(W,H);axes(g,W,H);const[w0,w1]=ols(RP),y=mean(RP.map(p=>p[1]));
+ let se=0,st=0;RP.forEach(p=>{se+=(p[1]-w0-w1*p[0])**2;st+=(p[1]-y)**2});
+ g.strokeStyle=col('--gold');g.lineWidth=2.5;g.beginPath();g.moveTo(mx(-6),my(w0-6*w1));g.lineTo(mx(6),my(w0+6*w1));g.stroke();
+ RP.forEach(p=>{g.fillStyle=col('--teal');g.beginPath();g.arc(mx(p[0]),my(p[1]),4.5,0,7);g.fill()});
+ stats('#s0',{'w₀':w0.toFixed(3),'w₁':w1.toFixed(3),'MSE (train)':(se/RP.length).toFixed(3),'R²':st?(1-se/st).toFixed(3):'—','Points':RP.length});
+ const x=+$('#px').value;$('#po').textContent='ŷ = '+(w0+w1*x).toFixed(3)}
+$('#c0').onclick=e=>{RP.push(unmp(e.target,e.clientX,e.clientY));lab0()};$('#r0').onclick=()=>{RP=R0();lab0()};$('#px').oninput=lab0;
+/* ---- lab 2: classifiers ---- */
+const PR={log:['epochs',10,500,100,1,'Models P(y=1)=σ(w·x+b), trained by gradient descent on log-loss. The boundary is a straight line.'],knn:['k',1,25,5,1,'Predicts the majority class among the k nearest training points. Small k = jagged boundary, large k = smooth.'],nb:null,svm:['C',.01,10,1,.01,'Linear SVM trained by sub-gradient descent on hinge loss + L2 penalty. Larger C = fewer margin violations allowed.'],dt:['max depth',1,10,3,1,'Greedy splits on one feature at a time using Gini impurity. Deep trees memorise the training data.'],rf:['trees',1,40,10,1,'Many depth-5 trees on bootstrap samples with random feature choice; the forest takes a majority vote.']};
+let LP=gen(5),cls=0,lseed=5;
+function lab1(){const m=$('#m').value,c=PR[m],pw=$('#pl');pw.style.display=c?'':'none';
+ let p=0;if(c){$('#pn').textContent=c[0];const s=$('#p');if(s.dataset.m!=m){s.min=c[1];s.max=c[2];s.step=c[4];s.value=c[3];s.dataset.m=m}p=+s.value;$('#pv').textContent=p}
+ $('#desc').textContent=c?c[5]:'Gaussian Naive Bayes: assumes features are independent given the class, estimates each class mean and variance, then compares log-posteriors.';
+ const[tr,te]=split(LP),f=fit(m,p,tr),[g,W,H]=cv('c1');regions(g,W,H,f,LP,te);
+ const a=acc(f,tr),b=acc(f,[...te]);stats('#s1',{'Train accuracy':(a*100).toFixed(1)+'%','Test accuracy':(b*100).toFixed(1)+'%','Train / test':tr.length+' / '+te.size});
+ $('#g1').textContent=a-b>.1?'Train accuracy is much higher than test accuracy: a sign of overfitting.':'Train and test accuracy are close, so this model generalises reasonably on this data.'}
+['m','p'].forEach(i=>$('#'+i).oninput=lab1);
+$('#c1').onclick=e=>{const[x,y]=unmp(e.target,e.clientX,e.clientY);LP.push([x,y,cls]);lab1()};
+$('#k0').onclick=()=>{cls=0;$('#k0').classList.add('on');$('#k1').classList.remove('on')};$('#k1').onclick=()=>{cls=1;$('#k1').classList.add('on');$('#k0').classList.remove('on')};
+$('#rg').onclick=()=>{lseed=Math.floor(Math.random()*9999);LP=gen(lseed);lab1()};
+/* ---- animations ---- */
+const GP=(()=>{const r=rng(2),a=[];for(let i=0;i<30;i++){const x=r()*6-3;a.push([x,1+.5*x+gs(r)*.4])}return a})();
+function gdHist(lr){let w=[0,0],h=[[0,0]];for(let e=0;e<60;e++){const er=GP.map(p=>w[0]+w[1]*p[0]-p[1]);w=[w[0]-lr*mean(er),w[1]-lr*mean(er.map((v,i)=>v*GP[i][0]))];if(!isFinite(w[0])||Math.abs(w[0])>1e6)break;h.push([...w])}return h}
+const J=(a,b)=>mean(GP.map(p=>(a+b*p[0]-p[1])**2))/2;
+const KP=(()=>{const r=rng(8),a=[];[[-3,-1.5],[2.5,2],[2,-2.5]].forEach(c=>{for(let i=0;i<40;i++)a.push([c[0]+gs(r)*.9,c[1]+gs(r)*.9])});return a})();
+function kmHist(k){const r=rng(4),u=new Set();let C=[];while(C.length<k){const i=Math.floor(r()*KP.length);if(!u.has(i)){u.add(i);C.push([...KP[i]])}}const H=[];
+ for(let it=0;it<30;it++){const L=KP.map(p=>{let b=0,bd=1e9;C.forEach((c,j)=>{const d=(p[0]-c[0])**2+(p[1]-c[1])**2;if(d<bd){bd=d;b=j}});return b});H.push({C:C.map(c=>[...c]),L});
+  const N=C.map((c,j)=>{const m=KP.filter((_,i)=>L[i]==j);return m.length?[mean(m.map(p=>p[0])),mean(m.map(p=>p[1]))]:c});const mv=N.some((c,j)=>Math.abs(c[0]-C[j][0])+Math.abs(c[1]-C[j][1])>1e-9);C=N;if(!mv)break}return H}
+const PP=(()=>{const r=rng(6),a=[];for(let i=0;i<60;i++){const x=gs(r)*2,y=.7*x+gs(r)*.6;a.push([x,y])}return a})();
+const CP=gen(9),[CTR,CTE]=split(CP);
+const A={
+reg:{t:'Gradient steps move the line from w=(0,0) toward the least-squares line.',p:['learning rate',.01,.5,.1,.01],b(lr){const h=gdHist(lr);return{n:h.length,d(i,g,W,H){const[mx,my]=mp(W,H);axes(g,W,H);GP.forEach(q=>{g.fillStyle=col('--teal');g.beginPath();g.arc(mx(q[0]),my(q[1]),4,0,7);g.fill()});const[a,b]=h[i];g.strokeStyle=col('--gold');g.lineWidth=2.5;g.beginPath();g.moveTo(mx(-6),my(a-6*b));g.lineTo(mx(6),my(a+6*b));g.stroke();return`epoch ${i}: w₀=${a.toFixed(3)}, w₁=${b.toFixed(3)}, loss J=${J(a,b).toFixed(4)}`}}}},
+gd:{t:'Contour colours show log J(w₀,w₁); the path is real gradient descent. A learning rate that is too large makes it zig-zag or diverge.',p:['learning rate',.01,.5,.1,.01],b(lr){const h=gdHist(lr);return{n:h.length,d(i,g,W,H){const x0=-1,x1=3,y0=-1,y1=2,cw=W/50,ch=H/34;let L=[],lo=9,hi=-9;for(let a=0;a<50;a++)for(let b=0;b<34;b++){const v=Math.log10(J(x0+(a+.5)/50*(x1-x0),y1-(b+.5)/34*(y1-y0)));L.push(v);lo=Math.min(lo,v);hi=Math.max(hi,v)}
+ L.forEach((v,k)=>{g.fillStyle=`hsl(${190-(v-lo)/(hi-lo)*150},55%,${32+(v-lo)/(hi-lo)*20}%)`;g.fillRect(Math.floor(k/34)*cw,(k%34)*ch,cw+1,ch+1)});
+ const X=v=>(v-x0)/(x1-x0)*W,Y=v=>(y1-v)/(y1-y0)*H;g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();h.slice(0,i+1).forEach((q,k)=>k?g.lineTo(X(q[0]),Y(q[1])):g.moveTo(X(q[0]),Y(q[1])));g.stroke();
+ const c=h[i];g.fillStyle='#fff';g.beginPath();g.arc(X(c[0]),Y(c[1]),5,0,7);g.fill();g.fillText('w₀ →',W-40,H-8);return`epoch ${i}: w=(${c[0].toFixed(3)}, ${c[1].toFixed(3)}), J=${J(c[0],c[1]).toFixed(4)}. Minimum near (1, 0.5).`}}}},
+km:{t:'Each frame: assign points to the nearest centroid, then move centroids to the cluster means. It stops when nothing moves.',p:['clusters k',1,6,3,1],b(k){const H=kmHist(k);return{n:H.length,d(i,g,W,Hh){const[mx,my]=mp(W,Hh),pal=['#2dd4bf','#d4af5a','#f472b6','#60a5fa','#a3e635','#fb923c'];KP.forEach((q,j)=>{g.fillStyle=pal[H[i].L[j]];g.beginPath();g.arc(mx(q[0]),my(q[1]),4,0,7);g.fill()});
+ H[i].C.forEach(c=>{g.strokeStyle=col('--tx');g.lineWidth=3;const x=mx(c[0]),y=my(c[1]);g.beginPath();g.moveTo(x-7,y-7);g.lineTo(x+7,y+7);g.moveTo(x+7,y-7);g.lineTo(x-7,y+7);g.stroke()});
+ const iner=KP.reduce((s,q,j)=>s+(q[0]-H[i].C[H[i].L[j]][0])**2+(q[1]-H[i].C[H[i].L[j]][1])**2,0);return`iteration ${i}: inertia = ${iner.toFixed(2)}`}}}},
+pca:{t:'Rotating a line through the mean: the variance of the projected points is largest along the first principal component (the top eigenvector of the covariance matrix).',b(){const sxx=mean(PP.map(p=>p[0]**2)),syy=mean(PP.map(p=>p[1]**2)),sxy=mean(PP.map(p=>p[0]*p[1])),th=.5*Math.atan2(2*sxy,sxx-syy),tr=sxx+syy,det=sxx*syy-sxy**2,l1=tr/2+Math.sqrt(tr*tr/4-det);
+ return{n:36,d(i,g,W,H){const[mx,my]=mp(W,H),a=i*5*Math.PI/180,u=[Math.cos(a),Math.sin(a)];axes(g,W,H);g.strokeStyle=col('--gold');g.lineWidth=2.5;g.beginPath();g.moveTo(mx(-6*u[0]),my(-6*u[1]));g.lineTo(mx(6*u[0]),my(6*u[1]));g.stroke();
+ PP.forEach(p=>{const t=p[0]*u[0]+p[1]*u[1];g.strokeStyle=col('--line');g.beginPath();g.moveTo(mx(p[0]),my(p[1]));g.lineTo(mx(t*u[0]),my(t*u[1]));g.stroke();g.fillStyle=col('--teal');g.beginPath();g.arc(mx(p[0]),my(p[1]),3.5,0,7);g.fill()});
+ const v=sxx*u[0]**2+2*sxy*u[0]*u[1]+syy*u[1]**2;return`angle ${i*5}°: projected variance = ${v.toFixed(3)}. PC1 is at ${((th*180/Math.PI+180)%180).toFixed(1)}° with variance ${l1.toFixed(3)} = ${(l1/tr*100).toFixed(1)}% of total.`}}}},
+dt:{t:'Depth 0 predicts one class everywhere; each extra level adds splits, so training accuracy climbs while test accuracy may stall or fall.',b(){return{n:9,d(i,g,W,H){const f=fit('dt',i,CTR);regions(g,W,H,f,CP,CTE);return`depth ${i}: train ${(acc(f,CTR)*100).toFixed(1)}%, test ${(acc(f,[...CTE])*100).toFixed(1)}%`}}}},
+rf:{t:'More trees vote, so the decision region becomes smoother and more stable.',b(){return{n:20,d(i,g,W,H){const f=fit('rf',i+1,CTR);regions(g,W,H,f,CP,CTE);return`${i+1} tree(s): train ${(acc(f,CTR)*100).toFixed(1)}%, test ${(acc(f,[...CTE])*100).toFixed(1)}%`}}}},
+svm:{t:'Sub-gradient descent on hinge loss: the separating line rotates and settles as epochs increase.',b(){const E=[0,1,2,3,5,8,12,20,35,60,100,160,250,400];return{n:E.length,d(i,g,W,H){const f=fit('svm',1,CTR,E[i]);regions(g,W,H,f,CP,CTE);return`${E[i]} epochs: train ${(acc(f,CTR)*100).toFixed(1)}%, test ${(acc(f,[...CTE])*100).toFixed(1)}%`}}}},
+knn:{t:'Small k follows individual points (low bias, high variance); large k averages many neighbours and smooths the boundary.',b(){return{n:13,d(i,g,W,H){const k=2*i+1,f=fit('knn',k,CTR);regions(g,W,H,f,CP,CTE);return`k = ${k}: train ${(acc(f,CTR)*100).toFixed(1)}%, test ${(acc(f,[...CTE])*100).toFixed(1)}%`}}}}};
+let cur=null,idx=0,tmr=null;
+function setup(){const k=$('#as').value,a=A[k],pr=$('#ap');pr.style.display=a.p?'':'none';let v;
+ if(a.p){const s=$('#apr');if(s.dataset.k!=k){s.min=a.p[1];s.max=a.p[2];s.step=a.p[4];s.value=a.p[3];s.dataset.k=k}v=+s.value;$('#apn').textContent=a.p[0];$('#apv').textContent=v}
+ cur=a.b(v);idx=0;$('#at').textContent=a.t;pause();draw()}
+function draw(){const[g,W,H]=cv('ca'),msg=cur.d(idx,g,W,H);$('#fr').textContent=`Frame ${idx+1}/${cur.n} · ${msg}`}
+function pause(){clearInterval(tmr);tmr=null}
+function play(){if(tmr)return;if(idx>=cur.n-1)idx=0;tmr=setInterval(()=>{if(idx<cur.n-1){idx++;draw()}else pause()},1100-$('#sp').value*160)}
+$('#as').onchange=setup;$('#apr').oninput=setup;$('#bp').onclick=play;$('#bs').onclick=pause;$('#br').onclick=()=>{pause();idx=0;draw()};
+$('#bb').onclick=()=>{pause();idx=Math.max(0,idx-1);draw()};$('#bf').onclick=()=>{pause();idx=Math.min(cur.n-1,idx+1);draw()};$('#sp').oninput=()=>{if(tmr){pause();play()}};
+/* ---- simulators ---- */
+function sims(){const r=rng(12),S=[];for(let i=0;i<40;i++){const x=r()*10;S.push([x,35+6*x+gs(r)*5])}const[w0,w1]=ols(S);let se=0;S.forEach(p=>se+=(p[1]-w0-w1*p[0])**2);const h=+$('#h').value;
+ stats('#s2',{'Predicted score':Math.min(100,w0+w1*h).toFixed(1),'Fitted line':w0.toFixed(1)+' + '+w1.toFixed(2)+'x','Residual SE':Math.sqrt(se/38).toFixed(2)});
+ const m=$('#cm').value,f=fit(m,m=='knn'?5:m=='log'?150:m=='dt'?4:15,CTR),a=f(+$('#f1').value,+$('#f2').value);
+ stats('#s3',{'Predicted class':a?'1 (teal)':'0 (gold)','Test accuracy':(acc(f,[...CTE])*100).toFixed(1)+'%'});
+ const H=kmHist(3),C=H[H.length-1].C,x=+$('#cx').value,y=+$('#cy').value,d=C.map(c=>Math.hypot(c[0]-x,c[1]-y)),j=d.indexOf(Math.min(...d));
+ stats('#s4',{'Assigned cluster':j+1,'Distance':d[j].toFixed(3),'Centroid':'('+C[j][0].toFixed(2)+', '+C[j][1].toFixed(2)+')'})}
+['h','cm','f1','f2','cx','cy'].forEach(i=>$('#'+i).oninput=sims);
+/* ---- router ---- */
+const RT={home(){},projects(){},reports(){},lab(){lab0();lab1()},anim:setup,sim:sims};
+function route(){const h=(location.hash||'#home').slice(1),p=RT[h]?h:'home';pause();
+ document.querySelectorAll('.pg').forEach(s=>s.classList.toggle('on',s.id==p));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+p));RT[p]()}
+addEventListener('hashchange',route);addEventListener('resize',()=>{if(location.hash=='#lab'||location.hash=='#anim')route()});
+$('#th').onclick=()=>{const d=document.documentElement;d.dataset.theme=getComputedStyle(d).colorScheme=='light'?'dark':'light';route()};
+route();
+</script>
+</body>
+</html>
